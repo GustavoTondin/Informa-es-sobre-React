@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>TDE01</title>
+</head>
+
+<body>
+
+    <nav>
+        <ul>
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#historia">História</a></li>
+            <li><a href="#empresas">Empresas</a></li>
+            <li><a href="#curiosidades">Curiosidades</a></li>
+        </ul>
+    </nav>
+
+    <header id="inicio">
+        <h1>React</h1>
+    </header>
+
+    <main >
+
+        <section id="sobre">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/a/a7/React-icon.svg" alt="Logo do React">
+            <div>
+                <h1>Oque é o React</h1>
+                <p><strong>React</strong> é uma biblioteca JavaScript criada pelo Facebook para a construção de
+                    interfaces de usuário (UI) dinâmicas e reativas. Ele é amplamente utilizado no desenvolvimento de
+                    aplicações web modernas e oferece uma abordagem baseada em componentes reutilizáveis.</p>
+                <p>Entre suas principais vantagens estão a performance otimizada com o Virtual DOM, a facilidade de
+                    manutenção e a vasta comunidade de suporte. Além disso, o React se integra facilmente com outras
+                    tecnologias.</p>
+                <p><a href="https://react.dev/reference/react" target="_blank">Acesse a documentação oficial do
+                        React</a></p>
+                <button onclick="mostrarVantagens()">Ver Vantagens do React</button>
+            </div>
+
+            <div id="vantagensBox">
+                <h3>✅ Vantagens do React</h3>
+                <ul id="listaVantagens"></ul>
+            </div>
+        </section>
+
+        <section id="historia">
+            <img src="https://cdn-icons-png.flaticon.com/512/29/29302.png"
+                    alt="Ícone de livro representando a história do React">
+            <div class="conteudo">
+                <h2>História do React</h2>
+                <div class="texto">
+                    <p>O React foi criado em 2013 pelo Facebook para resolver problemas de performance
+                        no feed de notícias, que exigia atualizações rápidas e constantes.</p>
+                    <p>Seu criador, Jordan Walke, introduziu a ideia do Virtual DOM, um
+                        recurso que tornou as atualizações na interface muito mais eficientes.</p>
+                    <p>Inicialmente usado apenas no Facebook, logo passou para o Instagram, mostrando
+                        sua versatilidade e desempenho superior.</p>
+                    <p>Em 2013, o React foi liberado como open source, permitindo que desenvolvedores
+                        do mundo todo pudessem contribuir para o projeto.</p>
+                    <p>Rapidamente, empresas como Netflix, Airbnb e Uber adotaram a biblioteca em suas plataformas.</p>
+                    <p>O React se consolidou como a base de inúmeros sites e aplicações modernas, oferecendo uma
+                        abordagem modular e escalável.</p>
+                    <p>Em 2019, a introdução dos React Hooks trouxe uma nova forma de lidar com estado
+                        e lógica nos componentes.</p>
+                    <p>Com o React Native, a tecnologia também passou a ser usada no desenvolvimento de
+                        aplicativos móveis.</p>
+                    <p>Hoje, o React é mantido pela Meta e por uma enorme comunidade de desenvolvedores apaixonados.</p>
+                    
+                </div>
+            </div>
+        </section>
+        
+        <section id="empresas">
+            <img src="https://cdn.worldvectorlogo.com/logos/netflix-3.svg " alt="Logos de empresas que utilizam React">
+            <div class="conteudo">
+                <h2>Empresas que usam React</h2>
+                <div class="texto">
+                    <p>Desde o seu lançamento em 2013, o React conquistou a confiança de inúmeras
+                        empresas ao redor do mundo. Sua estrutura flexível, a abordagem baseada em componentes e o
+                        Virtual DOM trouxeram velocidade e organização para projetos de todos os tamanhos.</p>
+                    <p>Gigantes da tecnologia como Facebook, Instagram,
+                        WhatsApp e Netflix adotaram o React como base para suas
+                        interfaces. Isso ajudou a popularizar a biblioteca e a torná-la uma das mais utilizadas no
+                        desenvolvimento web moderno.</p>
+                    <p>Além dessas, empresas como Airbnb, Uber,
+                        Discorde até mesmo bancos e startups de tecnologia utilizam o React em seus
+                        produtos e serviços.</p>
+                    <p>Esse reconhecimento global demonstra que o React não é apenas uma tendência, mas uma solução
+                        sólida e confiável para aplicações que exigem desempenho, escalabilidade e uma ótima experiência
+                        do usuário.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="curiosidades">
+            <img src=" https://cdn-icons-png.flaticon.com/512/622/622669.png" alt="Ícone de curiosidades sobre React">
+
+            <div class="conteudo">
+                <h2>Curiosidades sobre o React</h2>
+                <div class="texto">
+                    <p>O React vai muito além de uma simples biblioteca JavaScript. Ele carrega uma série de
+                        curiosidades e fatos interessantes que mostram sua importância no universo da programação.</p>
+                    <ul>
+                        <li>🔹 O React não é considerado um framework, e sim uma biblioteca focada em
+                            interface. Isso significa que ele cuida apenas do “visual”, deixando outros
+                            aspectos da aplicação para ferramentas complementares.</li>
+                        <li>🔹 O conceito de JSX — que mistura HTML e JavaScript — foi revolucionário
+                            no início, mas hoje é um dos maiores motivos para a popularidade do React.</li>
+                        <li>🔹 Com o React Native, a mesma base de código pode ser usada para criar
+                            aplicativos para iOS e Android, tornando o React uma ponte entre web e mobile.</li>
+                        <li>🔹 O React tem mais de 200 mil estrelas no GitHub, sendo um dos
+                            repositórios mais populares do mundo.</li>
+                        <li>🔹 Empresas de todos os tamanhos, de startups a corporações bilionárias, confiam no React
+                            para entregar experiências digitais incríveis.</li>
+                    </ul>
+                    <p>Esses detalhes mostram como o React se tornou uma peça fundamental no ecossistema do
+                        desenvolvimento web moderno.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <button id="btnTopo" title="Voltar ao topo">⬆️</button>
+
+    <footer>
+        <p>Criado por Gustavo Augusto Tondin soares - 2025</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
